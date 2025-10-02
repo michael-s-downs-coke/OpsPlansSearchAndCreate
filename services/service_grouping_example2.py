@@ -1,0 +1,3 @@
+"""
+Another service grouping placeholder.
+"""
